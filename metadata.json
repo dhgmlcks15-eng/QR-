@@ -1,0 +1,5 @@
+{
+  "name": "LinkSnap AI",
+  "description": "A smart URL shortener and QR code generator powered by Gemini. Shorten links, generate AI labels, and download custom QR codes instantly.",
+  "requestFramePermissions": []
+}
